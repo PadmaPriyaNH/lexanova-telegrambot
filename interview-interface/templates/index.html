@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Interview Assistant</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #e0f7fa, #b2ebf2);
+            /* background: linear-gradient(to right, #0f3057, #00587a); */
+            
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            /* background: rgba(255, 255, 255, 0.95); */
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        label, select, textarea, button {
+            display: block;
+            margin-top: 15px;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        select, textarea {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        #useVoiceBtn {
+            background-color: #2ecc71;
+            font-size: 14px;
+            padding: 8px 12px;
+            width: auto;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        #stopInterviewBtn {
+            background-color: #e74c3c;
+        }
+
+        #feedback, #score {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            display: none; /* Hide initially */
+        }
+
+        .question-box {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        #score span:first-child {
+            color: #2980b9;
+        }
+
+        #feedback span:first-child {
+            color: #27ae60;
+        }
+
+        #scoreValue, #feedbackValue {
+            color: black;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Interview Assistant</h1>
+
+        <label for="category">Select Category:</label>
+        <select id="category">
+            {% for cat in categories %}
+                <option value="{{ cat }}">{{ cat }}</option>
+            {% endfor %}
+        </select>
+
+        <button onclick="getQuestion()">Get Question</button>
+
+        <div class="center">
+            <button id="useVoiceBtn" onclick="startVoiceRecognition()">Use Voice</button>
+        </div>
+
+        <div class="question-box" id="question">Your question will appear here...</div>
+
+        <textarea id="answer" rows="6" placeholder="Type your answer here or use voice input..."></textarea>
+        <button onclick="submitAnswer()">Submit Answer</button>
+
+        <button id="stopInterviewBtn" onclick="stopInterview()">Stop Interview</button>
+
+        <div id="score">
+            <span>Score:</span> <span id="scoreValue"></span>
+        </div>
+        <div id="feedback">
+            <span>Feedback:</span> <span id="feedbackValue"></span>
+        </div>
+    </div>
+
+    <script>
+        let currentQuestion = "";
+        let currentKeywords = [];
+        let interviewActive = true;
+
+        async function getQuestion() {
+            if (!interviewActive) return;
+
+            const category = document.getElementById("category").value;
+
+            const response = await fetch("/get-question", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ category })
+            });
+
+            const data = await response.json();
+            if (data.message) {
+                document.getElementById("question").innerText = data.message;
+                currentQuestion = "";
+                currentKeywords = [];
+                return;
+            }
+
+            currentQuestion = data.question;
+            currentKeywords = data.keywords;
+            document.getElementById("question").innerText = currentQuestion;
+            document.getElementById("answer").value = "";
+            document.getElementById("feedbackValue").innerText = "";
+            document.getElementById("scoreValue").innerText = "";
+            document.getElementById("score").style.display = "none";
+            document.getElementById("feedback").style.display = "none";
+        }
+
+        async function submitAnswer() {
+            if (!interviewActive) return;
+
+            const answer = document.getElementById("answer").value.trim();
+            if (!currentQuestion || !answer) {
+                alert("Please get a question and enter your answer.");
+                return;
+            }
+
+            const response = await fetch("/submit-answer", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    question: currentQuestion,
+                    answer: answer,
+                    keywords: currentKeywords
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById("feedbackValue").innerText = "Error: " + data.error;
+                document.getElementById("scoreValue").innerText = "";
+                document.getElementById("score").style.display = "none";
+                document.getElementById("feedback").style.display = "block";
+            } else {
+                document.getElementById("scoreValue").innerText = data.score + " / 10";
+                document.getElementById("feedbackValue").innerText = data.feedback;
+                document.getElementById("score").style.display = "block";
+                document.getElementById("feedback").style.display = "block";
+            }
+        }
+
+        function startVoiceRecognition() {
+            if (!interviewActive) return;
+
+            if (!('webkitSpeechRecognition' in window)) {
+                alert("Sorry, your browser doesn't support voice recognition.");
+                return;
+            }
+
+            const recognition = new webkitSpeechRecognition();
+            recognition.lang = "en-US";
+            recognition.interimResults = false;
+            recognition.maxAlternatives = 1;
+
+            recognition.onresult = function(event) {
+                const transcript = event.results[0][0].transcript;
+                document.getElementById("answer").value = transcript;
+            };
+
+            recognition.onerror = function(event) {
+                alert("Voice recognition error: " + event.error);
+            };
+
+            recognition.start();
+        }
+
+        function stopInterview() {
+            interviewActive = false;
+            document.getElementById("question").innerText = "Thank you for participating in the interview. Please come back anytime!";
+            document.getElementById("answer").disabled = true;
+            document.getElementById("useVoiceBtn").disabled = true;
+            document.getElementById("stopInterviewBtn").disabled = true;
+
+            setTimeout(() => {
+                window.location.href = "/thankyou";
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

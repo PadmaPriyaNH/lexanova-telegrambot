@@ -1,0 +1,68 @@
+{
+    "technical": [
+        {
+            "question": "What programming languages do you know?",
+            "keywords": ["Python", "Java", "C", "C++", "JavaScript", "HTML", "CSS", "Django", "Flask"]
+        },
+        {
+            "question": "Explain object-oriented programming.",
+            "keywords": ["Object", "Class", "Inheritance", "Polymorphism", "Encapsulation", "Abstraction"]
+        },
+        {
+            "question": "What is the difference between Python and Java?",
+            "keywords": ["Syntax", "Static Typing", "Dynamic Typing", "Platform Independence", "Performance", "OOP"]
+        },
+        {
+            "question": "What is a database index, and why is it used?",
+            "keywords": ["Index", "Data Structure", "Speed", "Retrieval", "Performance", "SQL", "Database"]
+        },
+        {
+            "question": "Explain the concept of multithreading in programming.",
+            "keywords": ["Thread", "Concurrency", "Parallelism", "Synchronization", "CPU", "Performance"]
+        }
+    ],
+    "behavioral": [
+        {
+            "question": "Tell me about a time you worked in a team.",
+            "keywords": ["Teamwork", "Collaboration", "Communication", "Conflict Resolution", "Leadership"]
+        },
+        {
+            "question": "How do you handle stress at work?",
+            "keywords": ["Stress Management", "Adaptability", "Time Management", "Problem-Solving", "Calmness"]
+        },
+        {
+            "question": "Describe a challenge you faced and how you solved it.",
+            "keywords": ["Challenge", "Problem-Solving", "Creativity", "Perseverance", "Result"]
+        },
+        {
+            "question": "Give an example of how you handled conflict in a team.",
+            "keywords": ["Conflict Resolution", "Communication", "Empathy", "Compromise", "Teamwork"]
+        },
+        {
+            "question": "What motivates you to perform well in a job?",
+            "keywords": ["Motivation", "Goal", "Achievement", "Recognition", "Passion"]
+        }
+    ],
+    "general": [
+        {
+            "question": "Tell me about yourself.",
+            "keywords": ["Background", "Education", "Skills", "Experience", "Interests"]
+        },
+        {
+            "question": "What are your strengths and weaknesses?",
+            "keywords": ["Strengths", "Weaknesses", "Self-awareness", "Improvement"]
+        },
+        {
+            "question": "Why do you want to work here?",
+            "keywords": ["Company", "Values", "Goals", "Reputation", "Fit"]
+        },
+        {
+            "question": "Where do you see yourself in five years?",
+            "keywords": ["Career Goals", "Growth", "Ambition", "Future Plans"]
+        },
+        {
+            "question": "What do you know about our company?",
+            "keywords": ["Company", "Products", "Services", "Vision", "Values", "Mission"]
+        }
+    ]
+}

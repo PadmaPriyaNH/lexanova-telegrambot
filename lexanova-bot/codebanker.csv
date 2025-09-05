@@ -1,0 +1,1834 @@
+ID,Language,Purpose/Tag,Code Snippet
+1,C++,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+2,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+3,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+4,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+5,JavaScript,"check palindrome","function isPalindrome(s) {
+    return s === s.split('').reverse().join('');
+}"
+6,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+7,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+8,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+9,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+10,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+11,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+12,Python,"binary search","def binary_search(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+13,Python,"binary search iterative","def binary_search_iterative(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+14,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+15,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+16,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+17,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+18,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+19,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+20,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+21,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+22,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+23,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+24,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+25,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+26,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+27,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+28,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+29,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+30,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+31,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+32,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+33,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+34,Java,"calculate factorial iterative","int factorialIterative(int n) {
+    int result = 1;
+    for (int i = 1; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}"
+35,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+36,Java,"calculate factorial recursive","int factorialRecursive(int n) {
+    return (n == 0) ? 1 : n * factorialRecursive(n - 1);
+}"
+37,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+38,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+39,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+40,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+41,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+42,Java,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        System.out.print(a + " ");
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+43,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+44,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+45,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+46,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+47,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+48,Python,"binary search","def binary_search(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+49,Java,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        System.out.print(a + " ");
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+50,Python,"binary search","def binary_search(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+51,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+52,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+53,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+54,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+55,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+56,C++,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+57,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+58,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+59,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+60,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+61,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+62,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+63,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+64,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+65,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+66,JavaScript,"check palindrome","function isPalindrome(s) {
+    return s === s.split('').reverse().join('');
+}"
+67,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+68,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+69,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+70,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+71,Python,"binary search","def binary_search(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+72,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+73,C++,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+74,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+75,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+76,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+77,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+78,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+79,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+80,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+81,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+82,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+83,Python,"check palindrome","def is_palindrome(s):
+    return s == s[::-1]
+"
+84,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+85,Java,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        System.out.print(a + " ");
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+86,Python,"binary search","def binary_search(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+87,Python,"fibonacci series","def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=' ')
+        a, b = b, a + b
+}"
+88,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+89,Python,"binary search","def binary_search(arr, x):
+    low, high = 0, len(arr)-1
+    while low <= high:
+        mid = (low + high) // 2
+        if arr[mid] == x:
+            return mid
+        elif arr[mid] < x:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+"
+90,Python,"binary search recursive","def binary_search_recursive(arr, x, low, high):
+    if low > high:
+        return -1
+    mid = (low + high) // 2
+    if arr[mid] == x:
+        return mid
+    elif arr[mid] < x:
+        return binary_search_recursive(arr, x, mid + 1, high)
+    else:
+        return binary_search_recursive(arr, x, low, mid - 1)
+"
+91,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+92,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+93,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+94,Java,"fibonacci series iterative","void fibonacciIterative(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        System.out.print(a + " ");
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+95,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+96,JavaScript,"reverse a string","function reverseString(str) {
+    return str.split('').reverse().join('');
+}"
+97,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+98,Java,"binary search","int binarySearch(int[] arr, int x) {
+    int low = 0, high = arr.length - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+99,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+100,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+101,JavaScript,"binary search recursive","function binarySearchRecursive(arr, x, low, high) {
+    if (low > high) return -1;
+    let mid = Math.floor((low + high) / 2);
+    if (arr[mid] === x) return mid;
+    else if (arr[mid] < x) return binarySearchRecursive(arr, x, mid + 1, high);
+    else return binarySearchRecursive(arr, x, low, mid - 1);
+}"
+102,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+103,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+104,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+105,Python,"calculate factorial iterative","def factorial_iterative(n):
+    result = 1
+    for i in range(1, n + 1):
+        result *= i
+    return result
+"
+106,C++,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+107,Java,"calculate factorial","int factorial(int n) {
+    return (n == 0) ? 1 : n * factorial(n - 1);
+}"
+108,JavaScript,"binary search","function binarySearch(arr, x) {
+    let low = 0, high = arr.length - 1;
+    while (low <= high) {
+        let mid = Math.floor((low + high) / 2);
+        if (arr[mid] === x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+109,JavaScript,"check palindrome","function isPalindrome(s) {
+    return s === s.split('').reverse().join('');
+}"
+110,Python,"calculate factorial","def factorial(n):
+    return 1 if n == 0 else n * factorial(n-1)
+"
+111,C++,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << " ";
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+112,Java,"check palindrome","boolean isPalindrome(String s) {
+    return s.equals(new StringBuilder(s).reverse().toString());
+}"
+113,JavaScript,"fibonacci series","function fibonacci(n) {
+    let a = 0, b = 1;
+    for (let i = 0; i < n; i++) {
+        console.log(a);
+        [a, b] = [b, a + b];
+    }
+}"
+114,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+115,Java,"fibonacci series","void fibonacci(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        System.out.print(a + " ");
+        int temp = a;
+        a = b;
+        b = temp + b;
+    }
+}"
+116,C++,"check palindrome","bool isPalindrome(string s) {
+    return s == string(s.rbegin(), s.rend());
+}"
+117,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+118,C++,"binary search recursive","int binarySearchRecursive(vector<int>& arr, int x, int low, int high) {
+    if (low > high) return -1;
+    int mid = (low + high) / 2;
+    if (arr[mid] == x) return mid;
+    else if (arr[mid] < x) return binarySearchRecursive(arr, x, mid + 1, high);
+    else return binarySearchRecursive(arr, x, low, mid - 1);
+}"
+119,JavaScript,"check palindrome","function isPalindrome(s) {
+    return s === s.split('').reverse().join('');
+}"
+120,C++,"binary search","int binarySearch(vector<int>& arr, int x) {
+    int low = 0, high = arr.size() - 1;
+    while (low <= high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] == x) return mid;
+        else if (arr[mid] < x) low = mid + 1;
+        else high = mid - 1;
+    }
+    return -1;
+}"
+121,C++,"binary search recursive","int binarySearchRecursive(vector<int>& arr, int x, int low, int high) {
+    if (low > high) return -1;
+    int mid = (low + high) / 2;
+    if (arr[mid] == x) return mid;
+    else if (arr[mid] < x) return binarySearchRecursive(arr, x, mid + 1, high);
+    else return binarySearchRecursive(arr, x, low, mid - 1);
+}"
+122,Python,"add two numbers","def add_two_numbers(a, b):
+    return a + b
+"
+123,JavaScript,"add two numbers","function addTwoNumbers(a, b) {
+    return a + b;
+}"
+124,Java,"add two numbers","public int addTwoNumbers(int a, int b) {
+    return a + b;
+}"
+125,C++,"add two numbers","int addTwoNumbers(int a, int b) {
+    return a + b;
+}"
+126,Python,"check if number is even","def is_even(num):
+    return num % 2 == 0
+"
+127,JavaScript,"check if number is even","function isEven(num) {
+    return num % 2 === 0;
+}"
+128,Java,"check if number is even","public boolean isEven(int num) {
+    return num % 2 == 0;
+}"
+129,C++,"check if number is even","bool isEven(int num) {
+    return num % 2 == 0;
+}"
+130,Python,"check if number is odd","def is_odd(num):
+    return num % 2 != 0
+"
+131,JavaScript,"check if number is odd","function isOdd(num) {
+    return num % 2 !== 0;
+}"
+132,Java,"check if number is odd","public boolean isOdd(int num) {
+    return num % 2 != 0;
+}"
+133,C++,"check if number is odd","bool isOdd(int num) {
+    return num % 2 != 0;
+}"
+134,Python,"sum of array elements","def sum_of_array(arr):
+    return sum(arr)
+"
+135,JavaScript,"sum of array elements","function sumOfArray(arr) {
+    return arr.reduce((acc, val) => acc + val, 0);
+}"
+136,Java,"sum of array elements","public int sumOfArray(int[] arr) {
+    int sum = 0;
+    for (int num : arr) {
+        sum += num;
+    }
+    return sum;
+}"
+137,C++,"sum of array elements","int sumOfArray(vector<int>& arr) {
+    int sum = 0;
+    for (int num : arr) {
+        sum += num;
+    }
+    return sum;
+}"
+138,Python,"reverse a list","def reverse_list(lst):
+    return lst[::-1]
+"
+139,JavaScript,"reverse an array","function reverseArray(arr) {
+    return arr.reverse();
+}"
+140,Java,"reverse an array","public int[] reverseArray(int[] arr) {
+    int[] reversed = new int[arr.length];
+    for (int i = 0; i < arr.length; i++) {
+        reversed[i] = arr[arr.length - 1 - i];
+    }
+    return reversed;
+}"
+141,C++,"reverse an array","vector<int> reverseArray(vector<int>& arr) {
+    reverse(arr.begin(), arr.end());
+    return arr;
+}"
+142,Python,"count occurrences of element in list","def count_occurrences(lst, element):
+    return lst.count(element)
+"
+143,JavaScript,"count occurrences of element in array","function countOccurrences(arr, element) {
+    return arr.filter(item => item === element).length;
+}"
+144,Java,"count occurrences of element in array","public int countOccurrences(int[] arr, int element) {
+    int count = 0;
+    for (int num : arr) {
+        if (num == element) count++;
+    }
+    return count;
+}"
+145,C++,"count occurrences of element in array","int countOccurrences(vector<int>& arr, int element) {
+    int count = 0;
+    for (int num : arr) {
+        if (num == element) count++;
+    }
+    return count;
+}"
+146,Python,"find maximum element in list","def find_max(lst):
+    return max(lst)
+"
+147,JavaScript,"find maximum element in array","function findMax(arr) {
+    return Math.max(...arr);
+}"
+148,Java,"find maximum element in array","public int findMax(int[] arr) {
+    int max = arr[0];
+    for (int num : arr) {
+        if (num > max) max = num;
+    }
+    return max;
+}"
+149,C++,"find maximum element in array","int findMax(vector<int>& arr) {
+    int max = arr[0];
+    for (int num : arr) {
+        if (num > max) max = num;
+    }
+    return max;
+}"
+150,Python,"find minimum element in list","def find_min(lst):
+    return min(lst)
+"
+151,JavaScript,"find minimum element in array","function findMin(arr) {
+    return Math.min(...arr);
+}"
+152,Java,"find minimum element in array","public int findMin(int[] arr) {
+    int min = arr[0];
+    for (int num : arr) {
+        if (num < min) min = num;
+    }
+    return min;
+}"
+153,C++,"find minimum element in array","int findMin(vector<int>& arr) {
+    int min = arr[0];
+    for (int num : arr) {
+        if (num < min) min = num;
+    }
+    return min;
+}"
+154,Python,"sort a list","def sort_list(lst):
+    return sorted(lst)
+"
+155,JavaScript,"sort an array","function sortArray(arr) {
+    return arr.sort((a, b) => a - b);
+}"
+156,Java,"sort an array","public int[] sortArray(int[] arr) {
+    Arrays.sort(arr);
+    return arr;
+}"
+157,C++,"sort an array","vector<int> sortArray(vector<int>& arr) {
+    sort(arr.begin(), arr.end());
+    return arr;
+}"
+158,Python,"remove duplicates from list","def remove_duplicates(lst):
+    return list(set(lst))
+"
+159,JavaScript,"remove duplicates from array","function removeDuplicates(arr) {
+    return [...new Set(arr)];
+}"
+160,Java,"remove duplicates from array","public int[] removeDuplicates(int[] arr) {
+    return Arrays.stream(arr).distinct().toArray();
+}"
+161,C++,"remove duplicates from array","vector<int> removeDuplicates(vector<int>& arr) {
+    auto last = unique(arr.begin(), arr.end());
+    arr.erase(last, arr.end());
+    return arr;
+}"
+162,Python,"find common elements in two lists","def find_common_elements(lst1, lst2):
+    return list(set(lst1) & set(lst2))
+"
+163,JavaScript,"find common elements in two arrays","function findCommonElements(arr1, arr2) {
+    return arr1.filter(value => arr2.includes(value));
+}"
+164,Java,"find common elements in two arrays","public int[] findCommonElements(int[] arr1, int[] arr2) {
+    List<Integer> commonList = new ArrayList<>();
+    for (int num : arr1) {
+        if (Arrays.asList(arr2).contains(num)) {
+            commonList.add(num);
+        }
+    }
+    return commonList.stream().mapToInt(Integer::intValue).toArray();
+}"
+165,C++,"find common elements in two arrays","vector<int> findCommonElements(vector<int>& arr1, vector<int>& arr2) {
+    vector<int> common;
+    set<int> s(arr2.begin(), arr2.end());
+    for (int num : arr1) {
+        if (s.find(num) != s.end()) {
+            common.push_back(num);
+        }
+    }
+    return common;
+}"
+166,Python,"merge two sorted lists","def merge_sorted_lists(lst1, lst2):
+    return sorted(lst1 + lst2)
+"
+167,JavaScript,"merge two sorted arrays","function mergeSortedArrays(arr1, arr2) {
+    return [...arr1, ...arr2].sort((a, b) => a - b);
+}"
+168,Java,"merge two sorted arrays","public int[] mergeSortedArrays(int[] arr1, int[] arr2) {
+    int[] merged = new int[arr1.length + arr2.length];
+    int i = 0, j = 0, k = 0;
+    while (i < arr1.length && j < arr2.length) {
+        if (arr1[i] < arr2[j]) {
+            merged[k++] = arr1[i++];
+        } else {
+            merged[k++] = arr2[j++];
+        }
+    }
+    while (i < arr1.length) {
+        merged[k++] = arr1[i++];
+    }
+    while (j < arr2.length) {
+        merged[k++] = arr2[j++];
+    }
+    return merged;
+}"
+169,C++,"merge two sorted arrays","vector<int> mergeSortedArrays(vector<int>& arr1, vector<int>& arr2) {
+    vector<int> merged;
+    int i = 0, j = 0;
+    while (i < arr1.size() && j < arr2.size()) {
+        if (arr1[i] < arr2[j]) {
+            merged.push_back(arr1[i++]);
+        } else {
+            merged.push_back(arr2[j++]);
+        }
+    }
+    while (i < arr1.size()) {
+        merged.push_back(arr1[i++]);
+    }
+    while (j < arr2.size()) {
+        merged.push_back(arr2[j++]);
+    }
+    return merged;
+}"
+170,Python,"generate random number between 1 and 100","import random
+def generate_random_number():
+    return random.randint(1, 100)
+"
+171,JavaScript,"generate random number between 1 and 100","function generateRandomNumber() {
+    return Math.floor(Math.random() * 100) + 1;
+}"
+172,Java,"generate random number between 1 and 100","import java.util.Random;
+public int generateRandomNumber() {
+    Random rand = new Random();
+    return rand.nextInt(100) + 1;
+}"
+173,C++,"generate random number between 1 and 100","#include <cstdlib>
+#include <ctime>
+int generateRandomNumber() {
+    srand(time(0));
+    return rand() % 100 + 1;
+}"
+174,Python,"calculate average of list","def calculate_average(lst):
+    return sum(lst) / len(lst)
+"
+175,JavaScript,"calculate average of array","function calculateAverage(arr) {
+    const sum = arr.reduce((acc, val) => acc + val, 0);
+    return sum / arr.length;
+}"
+176,Java,"calculate average of array","public double calculateAverage(int[] arr) {
+    int sum = 0;
+    for (int num : arr) {
+        sum += num;
+    }
+    return (double) sum / arr.length;
+}"
+177,C++,"calculate average of array","double calculateAverage(vector<int>& arr) {
+    int sum = accumulate(arr.begin(), arr.end(), 0);
+    return static_cast<double>(sum) / arr.size();
+}"
+178,Python,"convert string to integer","def convert_string_to_int(s):
+    return int(s)
+"
+179,JavaScript,"convert string to integer","function convertStringToInt(s) {
+    return parseInt(s, 10);
+}"
+180,Java,"convert string to integer","public int convertStringToInt(String s) {
+    return Integer.parseInt(s);
+}"
+181,C++,"convert string to integer","int convertStringToInt(string s) {
+    return stoi(s);
+}"
+182,Python,"convert integer to string","def convert_int_to_string(i):
+    return str(i)
+"
+183,JavaScript,"convert integer to string","function convertIntToString(i) {
+    return i.toString();
+}"
+184,Java,"convert integer to string","public String convertIntToString(int i) {
+    return Integer.toString(i);
+}"
+185,C++,"convert integer to string","string convertIntToString(int i) {
+    return to_string(i);
+}"
+186,Python,"check if string is empty","def is_string_empty(s):
+    return s == ''
+"
+187,JavaScript,"check if string is empty","function isStringEmpty(s) {
+    return s === '';
+}"
+188,Java,"check if string is empty","public boolean isStringEmpty(String s) {
+    return s.isEmpty();
+}"
+189,C++,"check if string is empty","bool isStringEmpty(string s) {
+    return s.empty();
+}"
+190,Python,"check if string contains substring","def contains_substring(s, sub):
+    return sub in s
+"
+191,JavaScript,"check if string contains substring","function containsSubstring(s, sub) {
+    return s.includes(sub);
+}"
+192,Java,"check if string contains substring","public boolean containsSubstring(String s, String sub) {
+    return s.contains(sub);
+}"
+193,C++,"check if string contains substring","bool containsSubstring(string s, string sub) {
+    return s.find(sub) != string::npos;
+}"
+194,Python,"split string into words","def split_string_into_words(s):
+    return s.split()
+"
+195,JavaScript,"split string into words","function splitStringIntoWords(s) {
+    return s.split(' ');
+}"
+196,Java,"split string into words","public String[] splitStringIntoWords(String s) {
+    return s.split(\" \");
+}"
+197,C++,"split string into words","#include <sstream>
+vector<string> splitStringIntoWords(string s) {
+    vector<string> words;
+    stringstream ss(s);
+    string word;
+    while (ss >> word) {
+        words.push_back(word);
+    }
+    return words;
+}"
+198,Python,"join list of strings","def join_strings(lst):
+    return ' '.join(lst)
+"
+199,JavaScript,"join array of strings","function joinStrings(arr) {
+    return arr.join(' ');
+}"
+200,Java,"join array of strings","public String joinStrings(String[] arr) {
+    return String.join(\" \", arr);
+}"
+201,C++,"join array of strings","#include <algorithm>
+string joinStrings(vector<string>& arr) {
+    return accumulate(arr.begin(), arr.end(), string(), [](const string& a, const string& b) { return a + (a.empty() ? \"\" : \" \") + b; });
+}"
+202,Python,"count vowels in string","def count_vowels(s):
+    vowels = 'aeiouAEIOU'
+    return sum(1 for char in s if char in vowels)
+"
+203,JavaScript,"count vowels in string","function countVowels(s) {
+    const vowels = 'aeiouAEIOU';
+    return s.split('').filter(char => vowels.includes(char)).length;
+}"
+204,Java,"count vowels in string","public int countVowels(String s) {
+    int count = 0;
+    for (char c : s.toCharArray()) {
+        if (\"aeiouAEIOU\".indexOf(c) != -1) count++;
+    }
+    return count;
+}"
+205,C++,"count vowels in string","int countVowels(string s) {
+    int count = 0;
+    for (char c : s) {
+        if (string(\"aeiouAEIOU\").find(c) != string::npos) count++;
+    }
+    return count;
+}"
+206,Python,"check if list is empty","def is_list_empty(lst):
+    return len(lst) == 0
+"
+207,JavaScript,"check if array is empty","function isArrayEmpty(arr) {
+    return arr.length === 0;
+}"
+208,Java,"check if array is empty","public boolean isArrayEmpty(int[] arr) {
+    return arr.length == 0;
+}"
+209,C++,"check if array is empty","bool isArrayEmpty(vector<int>& arr) {
+    return arr.empty();
+}"
+210,Python,"find index of element in list","def find_index(lst, element):
+    try:
+        return lst.index(element)
+    except ValueError:
+        return -1
+"
+211,JavaScript,"find index of element in array","function findIndex(arr, element) {
+    return arr.indexOf(element);
+}"
+212,Java,"find index of element in array","public int findIndex(int[] arr, int element) {
+    for (int i = 0; i < arr.length; i++) {
+        if (arr[i] == element) return i;
+    }
+    return -1;
+}"
+213,C++,"find index of element in array","int findIndex(vector<int>& arr, int element) {
+    auto it = find(arr.begin(), arr.end(), element);
+    if (it != arr.end()) return distance(arr.begin(), it);
+    return -1;
+}"
+214,Python,"calculate power of a number","def power(base, exp):
+    return base ** exp
+"
+215,JavaScript,"calculate power of a number","function power(base, exp) {
+    return Math.pow(base, exp);
+}"
+216,Java,"calculate power of a number","public double power(double base, double exp) {
+    return Math.pow(base, exp);
+}"
+217,C++,"calculate power of a number","#include <cmath>
+double power(double base, double exp) {
+    return pow(base, exp);
+}"
+218,Python,"generate Fibonacci sequence up to n","def generate_fibonacci_sequence(n):
+    fib_sequence = [0, 1]
+    while len(fib_sequence) < n:
+        fib_sequence.append(fib_sequence[-1] + fib_sequence[-2])
+    return fib_sequence[:n]
+"
+219,JavaScript,"generate Fibonacci sequence up to n","function generateFibonacciSequence(n) {
+    let fibSequence = [0, 1];
+    while (fibSequence.length < n) {
+        fibSequence.push(fibSequence[fibSequence.length - 1] + fibSequence[fibSequence.length - 2]);
+    }
+    return fibSequence.slice(0, n);
+}"
+220,Java,"generate Fibonacci sequence up to n","public List<Integer> generateFibonacciSequence(int n) {
+    List<Integer> fibSequence = new ArrayList<>(Arrays.asList(0, 1));
+    while (fibSequence.size() < n) {
+        int next = fibSequence.get(fibSequence.size() - 1) + fibSequence.get(fibSequence.size() - 2);
+        fibSequence.add(next);
+    }
+    return fibSequence.subList(0, n);
+}"
+221,C++,"generate Fibonacci sequence up to n","vector<int> generateFibonacciSequence(int n) {
+    vector<int> fibSequence = {0, 1};
+    while (fibSequence.size() < n) {
+        fibSequence.push_back(fibSequence.back() + fibSequence[fibSequence.size() - 2]);
+    }
+    return vector<int>(fibSequence.begin(), fibSequence.begin() + n);
+}"
+222,Python,"check if number is prime","def is_prime(num):
+    if num <= 1: return False
+    for i in range(2, int(num**0.5) + 1):
+        if num % i == 0: return False
+    return True
+"
+223,JavaScript,"check if number is prime","function isPrime(num) {
+    if (num <= 1) return false;
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) return false;
+    }
+    return true;
+}"
+224,Java,"check if number is prime","public boolean isPrime(int num) {
+    if (num <= 1) return false;
+    for (int i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i == 0) return false;
+    }
+    return true;
+}"
+225,C++,"check if number is prime","bool isPrime(int num) {
+    if (num <= 1) return false;
+    for (int i = 2; i <= sqrt(num); i++) {
+        if (num % i == 0) return false;
+    }
+    return true;
+}"
+226,Python,"find largest prime factor","def largest_prime_factor(n):
+    i = 2
+    while i * i <= n:
+        if n % i:
+            i += 1
+        else:
+            n //= i
+    return n
+"
+227,JavaScript,"find largest prime factor","function largestPrimeFactor(n) {
+    let i = 2;
+    while (i * i <= n) {
+        if (n % i) {
+            i++;
+        } else {
+            n /= i;
+        }
+    }
+    return n;
+}"
+228,Java,"find largest prime factor","public long largestPrimeFactor(long n) {
+    long i = 2;
+    while (i * i <= n) {
+        if (n % i == 0) {
+            n /= i;
+        } else {
+            i++;
+        }
+    }
+    return n;
+}"
+229,C++,"find largest prime factor","long long largestPrimeFactor(long long n) {
+    long long i = 2;
+    while (i * i <= n) {
+        if (n % i == 0) {
+            n /= i;
+        } else {
+            i++;
+        }
+    }
+    return n;
+}"
+230,Python,"find GCD of two numbers","def gcd(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+"
+231,JavaScript,"find GCD of two numbers","function gcd(a, b) {
+    while (b) {
+        [a, b] = [b, a % b];
+    }
+    return a;
+}"
+232,Java,"find GCD of two numbers","public int gcd(int a, int b) {
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}"
+233,C++,"find GCD of two numbers","int gcd(int a, int b) {
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}"
+234,Python,"find LCM of two numbers","def lcm(a, b):
+    from math import gcd
+    return abs(a * b) // gcd(a, b)
+"
+235,JavaScript,"find LCM of two numbers","function lcm(a, b) {
+    function gcd(x, y) {
+        while (y) {
+            [x, y] = [y, x % y];
+        }
+        return x;
+    }
+    return Math.abs(a * b) / gcd(a, b);
+}"
+236,Java,"find LCM of two numbers","public int lcm(int a, int b) {
+    return Math.abs(a * b) / gcd(a, b);
+}
+public int gcd(int a, int b) {
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}"
+237,C++,"find LCM of two numbers","int lcm(int a, int b) {
+    return abs(a * b) / gcd(a, b);
+}
+int gcd(int a, int b) {
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}"
+238,Python,"check if string is alphanumeric","def is_alphanumeric(s):
+    return s.isalnum()
+"
+239,JavaScript,"check if string is alphanumeric","function isAlphanumeric(s) {
+    return /^[a-zA-Z0-9]+$/.test(s);
+}"
+240,Java,"check if string is alphanumeric","public boolean isAlphanumeric(String s) {
+    return s.matches(\"^[a-zA-Z0-9]+$\");
+}"
+241,C++,"check if string is alphanumeric","bool isAlphanumeric(string s) {
+    return all_of(s.begin(), s.end(), ::isalnum);
+}"
+242,Python,"calculate square root","import math
+def calculate_square_root(num):
+    return math.sqrt(num)
+"
+243,JavaScript,"calculate square root","function calculateSquareRoot(num) {
+    return Math.sqrt(num);
+}"
+244,Java,"calculate square root","public double calculateSquareRoot(double num) {
+    return Math.sqrt(num);
+}"
+245,C++,"calculate square root","#include <cmath>
+double calculateSquareRoot(double num) {
+    return sqrt(num);
+}"
+246,Python,"find the second largest element in list","def find_second_largest(lst):
+    if len(lst) < 2: return None
+    first, second = float('-inf'), float('-inf')
+    for num in lst:
+        if num > first:
+            second = first
+            first = num
+        elif num > second and num != first:
+            second = num
+    return second
+"
+247,JavaScript,"find the second largest element in array","function findSecondLargest(arr) {
+    if (arr.length < 2) return null;
+    let first = -Infinity, second = -Infinity;
+    for (let num of arr) {
+        if (num > first) {
+            second = first;
+            first = num;
+        } else if (num > second && num !== first) {
+            second = num;
+        }
+    }
+    return second;
+}"
+248,Java,"find the second largest element in array","public int findSecondLargest(int[] arr) {
+    if (arr.length < 2) return Integer.MIN_VALUE;
+    int first = Integer.MIN_VALUE, second = Integer.MIN_VALUE;
+    for (int num : arr) {
+        if (num > first) {
+            second = first;
+            first = num;
+        } else if (num > second && num != first) {
+            second = num;
+        }
+    }
+    return second;
+}"
+249,C++,"find the second largest element in array","int findSecondLargest(vector<int>& arr) {
+    if (arr.size() < 2) return INT_MIN;
+    int first = INT_MIN, second = INT_MIN;
+    for (int num : arr) {
+        if (num > first) {
+            second = first;
+            first = num;
+        } else if (num > second && num != first) {
+            second = num;
+        }
+    }
+    return second;
+}"
+250,Python,"check if list is sorted","def is_sorted(lst):
+    return lst == sorted(lst)
+"
+251,JavaScript,"check if array is sorted","function isArraySorted(arr) {
+    for (let i = 0; i < arr.length - 1; i++) {
+        if (arr[i] > arr[i + 1]) return false;
+    }
+    return true;
+}"
+252,Java,"check if array is sorted","public boolean isArraySorted(int[] arr) {
+    for (int i = 0; i < arr.length - 1; i++) {
+        if (arr[i] > arr[i + 1]) return false;
+    }
+    return true;
+}"
+253,C++,"check if array is sorted","bool isArraySorted(vector<int>& arr) {
+    for (size_t i = 0; i < arr.size() - 1; i++) {
+        if (arr[i] > arr[i + 1]) return false;
+    }
+    return true;
+}"
+254,Python,"calculate factorial iterative","def factorial_iterative(n):
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+"
+255,JavaScript,"calculate factorial iterative","function factorialIterative(n) {
+    let result = 1;
+    for (let i = 2; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}"
+256,Java,"calculate factorial iterative","public int factorialIterative(int n) {
+    int result = 1;
+    for (int i = 2; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}"
+257,C++,"calculate factorial iterative","int factorialIterative(int n) {
+    int result = 1;
+    for (int i = 2; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}"
+258,Python,"find the smallest element in list","def find_smallest(lst):
+    return min(lst)
+"
+259,JavaScript,"find the smallest element in array","function findSmallest(arr) {
+    return Math.min(...arr);
+}"
+260,Java,"find the smallest element in array","public int findSmallest(int[] arr) {
+    int min = arr[0];
+    for (int num : arr) {
+        if (num < min) min = num;
+    }
+    return min;
+}"
+261,C++,"find the smallest element in array","int findSmallest(vector<int>& arr) {
+    int min = arr[0];
+    for (int num : arr) {
+        if (num < min) min = num;
+    }
+    return min;
+}"
+262,Python,"find the largest element in list","def find_largest(lst):
+    return max(lst)
+"
+263,JavaScript,"find the largest element in array","function findLargest(arr) {
+    return Math.max(...arr);
+}"
+264,Java,"find the largest element in array","public int findLargest(int[] arr) {
+    int max = arr[0];
+    for (int num : arr) {
+        if (num > max) max = num;
+    }
+    return max;
+}"
+265,C++,"find the largest element in array","int findLargest(vector<int>& arr) {
+    int max = arr[0];
+    for (int num : arr) {
+        if (num > max) max = num;
+    }
+    return max;
+}"
+266,Python,"check if list contains duplicates","def contains_duplicates(lst):
+    return len(lst) != len(set(lst))
+"
+267,JavaScript,"check if array contains duplicates","function containsDuplicates(arr) {
+    return new Set(arr).size !== arr.length;
+}"
+268,Java,"check if array contains duplicates","public boolean containsDuplicates(int[] arr) {
+    Set<Integer> set = new HashSet<>();
+    for (int num : arr) {
+        if (!set.add(num)) return true;
+    }
+    return false;
+}"
+269,C++,"check if array contains duplicates","bool containsDuplicates(vector<int>& arr) {
+    unordered_set<int> set;
+    for (int num : arr) {
+        if (set.find(num) != set.end()) return true;
+        set.insert(num);
+    }
+    return false;
+}"
+270,Python,"remove whitespace from string","def remove_whitespace(s):
+    return ''.join(s.split())
+"
+271,JavaScript,"remove whitespace from string","function removeWhitespace(s) {
+    return s.replace(/\\s+/g, '');
+}"
+272,Java,"remove whitespace from string","public String removeWhitespace(String s) {
+    return s.replaceAll(\"\\\\s+\", \"\");
+}"
+273,C++,"remove whitespace from string","#include <algorithm>
+#include <cctype>
+std::string removeWhitespace(const std::string& s) {
+    std::string result;
+    std::copy_if(s.begin(), s.end(), std::back_inserter(result), [](unsigned char c) { return !std::isspace(c); });
+    return result;
+}"
+274,Python,"reverse words in string","def reverse_words(s):
+    return ' '.join(s.split()[::-1])
+"
+275,JavaScript,"reverse words in string","function reverseWords(s) {
+    return s.split(' ').reverse().join(' ');
+}"
+276,Java,"reverse words in string","public String reverseWords(String s) {
+    String[] words = s.split(\" \");
+    Collections.reverse(Arrays.asList(words));
+    return String.join(\" \", words);
+}"
+277,C++,"reverse words in string","#include <algorithm>
+#include <sstream>
+std::string reverseWords(const std::string& s) {
+    std::istringstream iss(s);
+    std::vector<std::string> words;
+    std::string word;
+    while (iss >> word) {
+        words.push_back(word);
+    }
+    std::reverse(words.begin(), words.end());
+    std::ostringstream oss;
+    for (size_t i = 0; i < words.size(); ++i) {
+        if (i != 0) oss << \" \";
+        oss << words[i];
+    }
+    return oss.str();
+}"
+278,Python,"check if two strings are anagrams","def are_anagrams(s1, s2):
+    return sorted(s1) == sorted(s2)
+"
+279,JavaScript,"check if two strings are anagrams","function areAnagrams(s1, s2) {
+    return s1.split('').sort().join('') === s2.split('').sort().join('');
+}"
+280,Java,"check if two strings are anagrams","public boolean areAnagrams(String s1, String s2) {
+    char[] charArray1 = s1.toCharArray();
+    char[] charArray2 = s2.toCharArray();
+    Arrays.sort(charArray1);
+    Arrays.sort(charArray2);
+    return Arrays.equals(charArray1, charArray2);
+}"
+281,C++,"check if two strings are anagrams","#include <algorithm>
+bool areAnagrams(const std::string& s1, const std::string& s2) {
+    std::string sorted_s1 = s1;
+    std::string sorted_s2 = s2;
+    std::sort(sorted_s1.begin(), sorted_s1.end());
+    std::sort(sorted_s2.begin(), sorted_s2.end());
+    return sorted_s1 == sorted_s2;
+}"
+282,Python,"find the longest word in string","def longest_word(s):
+    words = s.split()
+    return max(words, key=len)
+"
+283,JavaScript,"find the longest word in string","function longestWord(s) {
+    return s.split(' ').reduce((longest, currentWord) => currentWord.length > longest.length ? currentWord : longest, \"\");
+}"
+284,Java,"find the longest word in string","public String longestWord(String s) {
+    String[] words = s.split(\" \");
+    String longest = \"\";
+    for (String word : words) {
+        if (word.length() > longest.length()) {
+            longest = word;
+        }
+    }
+    return longest;
+}"
+285,C++,"find the longest word in string","#include <sstream>
+#include <algorithm>
+std::string longestWord(const std::string& s) {
+    std::istringstream iss(s);
+    std::string word, longest;
+    while (iss >> word) {
+        if (word.length() > longest.length()) {
+            longest = word;
+        }
+    }
+    return longest;
+}"
+286,Python,"capitalize first letter of each word","def capitalize_words(s):
+    return ' '.join(word.capitalize() for word in s.split())
+"
+287,JavaScript,"capitalize first letter of each word","function capitalizeWords(s) {
+    return s.split(' ').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+}"
+288,Java,"capitalize first letter of each word","public String capitalizeWords(String s) {
+    String[] words = s.split(\" \");
+    StringBuilder capitalized = new StringBuilder();
+    for (String word : words) {
+        capitalized.append(Character.toUpperCase(word.charAt(0))).append(word.substring(1)).append(\" \");
+    }
+    return capitalized.toString().trim();
+}"
+289,C++,"capitalize first letter of each word","#include <sstream>
+#include <cctype>
+std::string capitalizeWords(const std::string& s) {
+    std::istringstream iss(s);
+    std::string word;
+    std::ostringstream oss;
+    while (iss >> word) {
+        word[0] = std::toupper(word[0]);
+        oss << word << \" \";
+    }
+    std::string result = oss.str();
+    return result.substr(0, result.length() - 1);
+}"
+290,Python,"count words in string","def count_words(s):
+    return len(s.split())
+"
+291,JavaScript,"count words in string","function countWords(s) {
+    return s.split(' ').filter(word => word.length > 0).length;
+}"
+292,Java,"count words in string","public int countWords(String s) {
+    String[] words = s.trim().split(\"\\\\s+\");
+    return words.length;
+}"
+293,C++,"count words in string","#include <sstream>
+int countWords(const std::string& s) {
+    std::istringstream iss(s);
+    std::string word;
+    int count = 0;
+    while (iss >> word) {
+        count++;
+    }
+    return count;
+}"
+294,Python,"find the length of the longest increasing subsequence","def longest_increasing_subsequence(arr):
+    if not arr: return 0
+    dp = [1] * len(arr)
+    for i in range(1, len(arr)):
+        for j in range(i):
+            if arr[i] > arr[j]:
+                dp[i] = max(dp[i], dp[j] + 1)
+    return max(dp)
+"
+295,JavaScript,"find the length of the longest increasing subsequence","function longestIncreasingSubsequence(arr) {
+    if (arr.length === 0) return 0;
+    const dp = new Array(arr.length).fill(1);
+    for (let i = 1; i < arr.length; i++) {
+        for (let j = 0; j < i; j++) {
+            if (arr[i] > arr[j]) {
+                dp[i] = Math.max(dp[i], dp[j] + 1);
+            }
+        }
+    }
+    return Math.max(...dp);
+}"
+296,Java,"find the length of the longest increasing subsequence","public int longestIncreasingSubsequence(int[] arr) {
+    if (arr.length == 0) return 0;
+    int[] dp = new int[arr.length];
+    Arrays.fill(dp, 1);
+    for (int i = 1; i < arr.length; i++) {
+        for (int j = 0; j < i; j++) {
+            if (arr[i] > arr[j]) {
+                dp[i] = Math.max(dp[i], dp[j] + 1);
+            }
+        }
+    }
+    return Arrays.stream(dp).max().orElse(0);
+}"
+297,C++,"find the length of the longest increasing subsequence","#include <vector>
+#include <algorithm>
+int longestIncreasingSubsequence(std::vector<int>& arr) {
+    if (arr.empty()) return 0;
+    std::vector<int> dp(arr.size(), 1);
+    for (size_t i = 1; i < arr.size(); i++) {
+        for (size_t j = 0; j < i; j++) {
+            if (arr[i] > arr[j]) {
+                dp[i] = std::max(dp[i], dp[j] + 1);
+            }
+        }
+    }
+    return *std::max_element(dp.begin(), dp.end());
+}"
+298,Python,"check if list is palindrome","def is_list_palindrome(lst):
+    return lst == lst[::-1]
+"
+299,JavaScript,"check if array is palindrome","function isArrayPalindrome(arr) {
+    return arr.join('') === arr.slice().reverse().join('');
+}"
+300,Java,"check if array is palindrome","public boolean isArrayPalindrome(int[] arr) {
+    int left = 0, right = arr.length - 1;
+    while (left < right) {
+        if (arr[left] != arr[right]) return false;
+        left++;
+        right--;
+    }
+    return true;
+}"
+301,C++,"check if array is palindrome","bool isArrayPalindrome(std::vector<int>& arr) {
+    int left = 0, right = arr.size() - 1;
+    while (left < right) {
+        if (arr[left] != arr[right]) return false;
+        left++;
+        right--;
+    }
+    return true;
+}"
+302,Python,"find the first non-repeating character in string","def first_non_repeating_character(s):
+    char_count = {}
+    for char in s:
+        char_count[char] = char_count.get(char, 0) + 1
+    for char in s:
+        if char_count[char] == 1:
+            return char
+    return None
+"
+303,JavaScript,"find the first non-repeating character in string","function firstNonRepeatingCharacter(s) {
+    const charCount = {};
+    for (let char of s) {
+        charCount[char] = (charCount[char] || 0) + 1;
+    }
+    for (let char of s) {
+        if (charCount[char] === 1) return char;
+    }
+    return null;
+}"
+304,Java,"find the first non-repeating character in string","public char firstNonRepeatingCharacter(String s) {
+    Map<Character, Integer> charCount = new HashMap<>();
+    for (char c : s.toCharArray()) {
+        charCount.put(c, charCount.getOrDefault(c, 0) + 1);
+    }
+    for (char c : s.toCharArray()) {
+        if (charCount.get(c) == 1) return c;
+    }
+    return '\\0';
+}"
+305,C++,"find the first non-repeating character in string","#include <unordered_map>
+char firstNonRepeatingCharacter(const std::string& s) {
+    std::unordered_map<char, int> charCount;
+    for (char c : s) {
+        charCount[c]++;
+    }
+    for (char c : s) {
+        if (charCount[c] == 1) return c;
+    }
+    return '\\0';
+}"
+306,Python,"check if string is a valid email","import re
+def is_valid_email(email):
+    pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$'
+    return re.match(pattern, email) is not None
+"
+307,JavaScript,"check if string is a valid email","function isValidEmail(email) {
+    const pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    return pattern.test(email);
+}"
+308,Java,"check if string is a valid email","import java.util.regex.*;
+public boolean isValidEmail(String email) {
+    String pattern = \"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$\";
+    Pattern compiledPattern = Pattern.compile(pattern);
+    Matcher matcher = compiledPattern.matcher(email);
+    return matcher.matches();
+}"
+309,C++,"check if string is a valid email","#include <regex>
+bool isValidEmail(const std::string& email) {
+    std::regex pattern(R\"(^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$)\");
+    return std::regex_match(email, pattern);
+}"
+310,Python,"find the intersection of two lists","def find_intersection(lst1, lst2):
+    return list(set(lst1) & set(lst2))
+"
+311,JavaScript,"find the intersection of two arrays","function findIntersection(arr1, arr2) {
+    return arr1.filter(value => arr2.includes(value));
+}"
+312,Java,"find the intersection of two arrays","import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
+public int[] findIntersection(int[] arr1, int[] arr2) {
+    Set<Integer> set1 = new HashSet<>();
+    for (int num : arr1) {
+        set1.add(num);
+    }
+    Set<Integer> intersection = new HashSet<>();
+    for (int num : arr2) {
+        if (set1.contains(num)) {
+            intersection.add(num);
+        }
+    }
+    return intersection.stream().mapToInt(Integer::intValue).toArray();
+}"
+313,C++,"find the intersection of two arrays","#include <unordered_set>
+#include <vector>
+std::vector<int> findIntersection(std::vector<int>& arr1, std::vector<int>& arr2) {
+    std::unordered_set<int> set1(arr1.begin(), arr1.end());
+    std::unordered_set<int> intersection;
+    for (int num : arr2) {
+        if (set1.find(num) != set1.end()) {
+            intersection.insert(num);
+        }
+    }
+    return std::vector<int>(intersection.begin(), intersection.end());
+}"

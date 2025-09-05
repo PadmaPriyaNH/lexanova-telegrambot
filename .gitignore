@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+output.mp3
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Cache directories
+.mypy_cache/
+.python_cache/
+.cache/
+
+# Model/cache data
+# Prefer keeping large caches out of VCS
+# Add your HF cache path if needed
+# For Windows example path used in settings:
+# C:\\Users\\user\\custom_cache

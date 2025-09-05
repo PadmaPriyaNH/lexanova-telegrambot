@@ -1,0 +1,16 @@
+requests
+yt-dlp
+beautifulsoup4
+python-telegram-bot==20.3
+gTTS
+pandas
+numpy
+sentence-transformers
+scikit-learn
+deep-translator
+cohere
+aiohttp
+Flask
+gunicorn
+spacy
+python-dotenv
