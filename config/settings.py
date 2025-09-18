@@ -87,7 +87,15 @@ UNSPLASH_ACCESS_KEY = env("UNSPLASH_ACCESS_KEY")
 
 # Resources and caches
 TRANSFORMERS_CACHE = env("TRANSFORMERS_CACHE")
-CODEBANKER_CSV_PATH = env("CODEBANKER_CSV_PATH", str(DEFAULT_CODEBANKER_CSV))
+# Resolve CODEBANKER_CSV_PATH robustly: ignore invalid paths (e.g., Windows paths on Linux)
+_raw_csv = env("CODEBANKER_CSV_PATH", str(DEFAULT_CODEBANKER_CSV))
+try:
+    from pathlib import Path as _Path
+    if not _Path(_raw_csv).is_file():
+        _raw_csv = str(DEFAULT_CODEBANKER_CSV)
+except Exception:
+    _raw_csv = str(DEFAULT_CODEBANKER_CSV)
+CODEBANKER_CSV_PATH = _raw_csv
 
 # External URLs (configurable)
 INTERVIEW_URL = env("INTERVIEW_URL", "http://127.0.0.1:8000")

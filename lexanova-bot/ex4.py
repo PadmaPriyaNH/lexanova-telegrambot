@@ -13,9 +13,10 @@ from sklearn.metrics.pairwise import cosine_similarity
 import html
 import logging
 import re
+from pathlib import Path
 
 # Configure environment and paths via centralized settings
-from config.settings import TRANSFORMERS_CACHE, CODEBANKER_CSV_PATH
+from config.settings import TRANSFORMERS_CACHE, CODEBANKER_CSV_PATH, DEFAULT_CODEBANKER_CSV
 
 if TRANSFORMERS_CACHE:
     os.environ['TRANSFORMERS_CACHE'] = TRANSFORMERS_CACHE
@@ -28,6 +29,22 @@ logging.basicConfig(
     level=logging.INFO
 )
 logger = logging.getLogger(__name__)
+
+# Resolve CSV path robustly (env may be set to invalid absolute path)
+if not Path(CSV_PATH).is_file():
+    alt1 = str(DEFAULT_CODEBANKER_CSV)
+    if Path(alt1).is_file():
+        logger.info(f"Using default codebanker path: {alt1}")
+        CSV_PATH = alt1
+    else:
+        alt2 = os.path.join(os.path.dirname(__file__), "codebanker.csv")
+        if Path(alt2).is_file():
+            logger.info(f"Using local codebanker path: {alt2}")
+            CSV_PATH = alt2
+        else:
+            logger.warning(
+                f"codebanker.csv not found at {CSV_PATH}, {alt1}, or {alt2}. The next read may fail."
+            )
 
 try:
     # Load and prepare CSV data
